@@ -77,13 +77,21 @@ dbook.save
 
 View dbook in Fedora at: [http://127.0.0.1:8983/fedora/rest/dev/bd-21]
 
+![screen shot 2015-09-12](https://raw.githubusercontent.com/wiki/elrayle/hydra-works-demo/images/fedora_bd-21.png)
+
 #### Observations:
 
 * predicate for pages is ldp:contains with link to /bd-21/pages 
 
 Click link to /bd-21/pages under ldp:contains
 
-_Should see the page, but don't.  Not sure why._
+![screen shot 2015-09-12](https://raw.githubusercontent.com/wiki/elrayle/hydra-works-demo/images/fedora_bd-21_pages.png)
+
+/bi-21/pages is the DirectContainer and has predicates...
+
+* hasModel ActiveFedora::DirectContainer
+* defines predicate to use for ldp:hasMemberRelationship - DC.hasPart (because we set it in the definition of the container)
+* _Should see the page, but don't.  Not sure why._
 
 
 ### Indirect Container
